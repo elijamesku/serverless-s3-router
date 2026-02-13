@@ -4,6 +4,8 @@ import os, json, urllib.parse, boto3, datetime
 # date stamps and epoch seconds for logging purposes
 import time
 
+import utils.transport
+import utils.session
 # setting up the dynamodb client
 # log table - deploy without ddb during testing
 ddb = boto3.client("dynamodb")
